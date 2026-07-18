@@ -55,7 +55,6 @@ The application allows guests to explore properties, search and filter stays, vi
 
 ## Application Screenshots
 
-Create a folder named `screenshots` in the project root and place the screenshots using the filenames shown below.
 
 ### Home and Property Search
 
